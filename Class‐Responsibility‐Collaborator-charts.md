@@ -2,8 +2,7 @@ Here are the Class-Responsibility-Collaborator charts for the classes. Note that
 
 | Class            | Status  |
 |------------------|---|
-| Responsibilities | The status of a node
-The states are: Success, Failure, Running, Waiting (with duration of custom types)  |
+| Responsibilities | The status of a node. The states are: Success, Failure, Running, Waiting (with duration of custom types)  |
 | Collaborators    | All nodes |
 
 | Class            | TreeNode  |
@@ -48,13 +47,7 @@ The states are: Success, Failure, Running, Waiting (with duration of custom type
 
 | Class            | BehaviorTree  |
 |------------------|---|
-| Responsibilities | The instance to arm up the necessary nodes
-Creates the blackboard
-The instance to start the root node’s tick in order to kick-off the chain-reaction.
-Can toggle the run mode: once, cycling, determined number of times
-Should be the base class to any specifically customized behavior tree
-Should have its own name to easily being called
-Should be able to be run individually or be integrated into other Behavior tree as the latter’s sub-tree  |
+| Responsibilities | The instance to arm up the necessary nodes. Creates the blackboard. The instance to start the root node’s tick in order to kick-off the chain-reaction. Can toggle the run mode: once, cycling, determined number of times. Should be the base class to any specifically customized behavior tree. Should have its own name to easily being called. Should be able to be run individually or be integrated into other Behavior tree as the latter’s sub-tree.  |
 | Collaborators    | All nodes  |
 
 | Class            | ScriptParser  |
@@ -65,13 +58,10 @@ Build up the rrequested BT  |
 
 | Class            | NodeFactory  |
 |------------------|---|
-| Responsibilities | Create the corresponding node instance upon request following the open-close and single-responsibility principles
-Most probably this is a simple factory not an abstract one as yet  |
+| Responsibilities | Create the corresponding node instance upon request following the open-close and single-responsibility principles. Most probably this is a simple factory not an abstract one as yet  |
 | Collaborators    | TreeNode, BehaviorTree  |
 
 | Class            | BT_GUI  |
 |------------------|---|
-| Responsibilities | Offer a GUI interface for user to visualize the tree
-Allow user to modify the tree nodes’ graphically and the current tree will be sync up in the YAML script file
-  |
+| Responsibilities | Offer a GUI interface for user to visualize the tree Allow user to modify the tree nodes’ graphically and the current tree will be sync up in the YAML script file |
 | Collaborators    | BehaviorTree, Script_parser  |
